@@ -1,0 +1,6 @@
+{
+  "name": "n8n AI Job Automator Hub",
+  "description": "A production-grade n8n workflow builder, validator, and interactive simulation platform tailored for Rowthu Saikiran, featuring full n8n JSON export and a live Gemini matching playground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
